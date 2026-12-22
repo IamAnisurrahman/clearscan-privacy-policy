@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ClearScan</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0d9488;
+      --accent-soft: #f0fdfa;
+      --border: #e2e8f0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --surface: #111b2e;
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --accent: #2dd4bf;
+        --accent-soft: #0f2e2c;
+        --border: #1e293b;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 28px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      line-height: 1.35;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .highlight-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      color: var(--text);
+      font-size: 15px;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 18px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Privacy Policy</span>
+      <h1>ClearScan Privacy Policy</h1>
+      <p class="meta">
+        Effective Date: December 22, 2026 &nbsp;•&nbsp; Developer: <strong>[Your Name / Company]</strong>
+      </p>
+    </header>
+
+    <p>
+      This Privacy Policy explains how <strong>ClearScan</strong> ("we", "our", or "the App") handles
+      information when you use the ClearScan Android application. We built ClearScan to work
+      privately on your device without requiring an account or sign-in.
+    </p>
+
+    <div class="highlight-box">
+      <strong>Quick Summary:</strong> ClearScan does not require an account, does not show ads,
+      and does not sell your data. Your scans, PDFs, folders, and e-signatures are stored locally
+      on your device. Cloud servers are only contacted when you choose to run an AI feature
+      (such as OCR, Summarization, Translation, Smart Extract, or Ask Document).
+    </div>
+
+    <h2>1. Information We Collect</h2>
+    <p>
+      <strong>We do not collect personal account information.</strong> ClearScan has no login,
+      registration, or user profile system. We do not collect your name, email address, phone number,
+      location, or contacts inside the app.
+    </p>
+    <p>
+      If you contact us by email for support, we will only use your email address and message
+      contents to respond to your request.
+    </p>
+
+    <h2>2. Local On-Device Storage</h2>
+    <p>
+      All scanned images, perspective-cropped pages, generated PDFs, folders, tags, saved
+      e-signatures, and extracted text results are stored locally on your device in ClearScan's
+      private app storage and local database.
+    </p>
+    <ul>
+      <li>
+        <strong>Gallery Export:</strong> When Gallery auto-save is enabled (or when you manually
+        save a page to Gallery), scanned JPEG images are written to your device's
+        <code>Pictures/ClearScan</code> folder.
+      </li>
+      <li>
+        <strong>PDF &amp; File Sharing:</strong> When you export or share a PDF, image, CSV, or TXT
+        file, the file is created locally and handed off only to the app or location you select.
+      </li>
+      <li>
+        <strong>Device Backup:</strong> Depending on your Android device settings, Android system
+        backup may include app data in your personal Google device backup. You can manage or disable
+        this in your Android system settings.
+      </li>
+    </ul>
+
+    <h2>3. Permissions We Request</h2>
+    <p>ClearScan only requests permissions needed for its core scanning features:</p>
+    <ul>
+      <li>
+        <strong>Camera (<code>CAMERA</code>):</strong> Used strictly to capture photos of documents,
+        receipts, notes, and ID cards for scanning. Camera frames are processed on-device for live
+        edge detection and are not streamed or uploaded automatically.
+      </li>
+      <li>
+        <strong>Legacy Storage (<code>WRITE_EXTERNAL_STORAGE</code>, Android 9 and older only):</strong>
+        Used only on older Android versions to save exported JPEG scans into your device Gallery.
+        On Android 10 and newer, ClearScan uses scoped storage and the system Photo Picker, which
+        require no broad storage permissions.
+      </li>
+      <li>
+        <strong>Internet (<code>INTERNET</code>):</strong> Used solely when you actively invoke
+        AI document features (OCR, Summarize, Translate, Smart Extract, Ask Document) and for
+        Firebase App Check integrity verification.
+      </li>
+    </ul>
+
+    <h2>4. AI Features &amp; Third-Party Services</h2>
+    <p>
+      Ordinary document scanning, cropping, filtering, e-signature placement, Gallery saving, and
+      PDF creation happen entirely on your device.
+    </p>
+    <p>
+      When you choose to use an <strong>AI Studio</strong> feature (OCR text extraction,
+      summarization, translation, smart field extraction, or document Q&amp;A), the selected
+      document page images (up to 4 pages) and/or extracted text and your prompt are transmitted
+      securely over HTTPS to <strong>Google Firebase AI Logic (Gemini API)</strong> solely to
+      generate the requested output. ClearScan also uses <strong>Firebase App Check</strong> to
+      protect the AI service from abuse and unauthorized requests.
+    </p>
+    <p>
+      For more details on how Google handles data for Firebase and AI services, please review:
+    </p>
+    <ul>
+      <li>
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+          Google Privacy Policy
+        </a>
+      </li>
+      <li>
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">
+          Firebase Privacy and Security
+        </a>
+      </li>
+    </ul>
+    <p>
+      If you prefer not to transmit any document content to cloud AI services, you can use all
+      scanning, editing, PDF, Gallery export, and e-signature tools without tapping AI features.
+    </p>
+
+    <h2>5. Advertising, Analytics &amp; Tracking</h2>
+    <p>
+      ClearScan does <strong>not</strong> display third-party advertisements, does not use
+      advertising IDs, and does not sell, rent, or trade your information to third parties.
+    </p>
+
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>
+      Because your documents stay on your device, you have full control over them:
+    </p>
+    <ul>
+      <li>Delete individual documents, pages, folders, or saved e-signatures directly inside ClearScan.</li>
+      <li>Delete exported images from your device's Gallery (<code>Pictures/ClearScan</code>) anytime.</li>
+      <li>Clear all ClearScan app data via <em>Android Settings → Apps → ClearScan → Storage → Clear data</em>, or uninstall the app.</li>
+    </ul>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      ClearScan is a general-purpose productivity utility and is not directed at children under
+      the age of 13. We do not knowingly collect personal information from children.
+    </p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time if app features or legal requirements
+      change. Any updates will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have questions or requests regarding this Privacy Policy or ClearScan, please contact:
+    </p>
+    <ul>
+      <li><strong>Developer:</strong> [Your Name / Company]</li>
+      <li><strong>Email:</strong> <a href="mailto:[your-email@example.com]">[your-email@example.com]</a></li>
+    </ul>
+
+    <footer>
+      © 2026 [Your Name / Company]. All rights reserved. — ClearScan Android App
+    </footer>
+  </main>
+</body>
+</html>
